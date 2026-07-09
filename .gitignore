@@ -1,0 +1,26 @@
+# Data
+data/
+*.parquet
+*.csv
+
+#Models
+src/models/*.pkl
+*.pkl
+
+
+# Logs & Environment
+aml_env/
+venv/
+.venv/
+env/
+.env
+
+__pycache__/
+.pytest_cache/
+.prefect/
+mlruns/
+*.pyc
+
+# IDEs
+.vscode/
+.idea/

@@ -1,0 +1,181 @@
+# ==========================================================================
+# 1. STRUCTURE CONFIGURATION - AML NETWORK
+# ==========================================================================
+project:
+  name: aml_network_intelligence
+  env: development
+  version: 1.1.0
+
+paths:
+  raw_data: data/raw/paysim.csv
+  ingested_raw_data: data/raw/paysim_aml_work.parquet
+  processed_data: data/processed/transactions.parquet
+  network_graph: data/processed/network_graph.gpickle
+  features: data/processed/features.parquet
+  train_features: data/processed/train_features.parquet
+  test_features: data/processed/test_features.parquet
+  train_processed_data: data/processed/X_train_preprocessed.parquet
+  test_processed_data: data/processed/X_test_preprocessed.parquet
+  reports_dir: reports/
+  logs_dir: logs/
+
+data:
+  chunksize: 500000  
+  sampling:
+    enabled: true
+    healthy_fraction: 0.20  
+    keep_all_fraud: true    
+    
+  id_columns:
+    - nameOrig
+    - nameDest
+  transaction_columns:
+    - amount
+    - type
+    - oldbalanceOrg
+    - newbalanceOrig
+    - oldbalanceDest
+    - newbalanceDest
+
+behavioral_features:
+  enabled: true
+  fields:
+    - sender_freq
+    - recipient_freq
+    - sender_tenure
+    - recipient_tenure
+    - balance_ratio
+    - amount_category
+
+temporal:
+  columns:
+    - hour
+    - day_of_week
+    - day_of_month
+    - week_of_month
+    - is_weekend
+
+network:
+  max_nodes: 50000
+  min_transactions: 1
+  algorithms:
+    community_detection: louvain
+    centrality:
+      - degree
+      - betweenness
+      - pagerank
+    clustering_coefficient: true 
+  seed: 42
+
+features:
+  include_behavioral_features: true
+  include_network_features: true
+  include_transaction_features: true
+
+models:
+  anomaly_detection:
+    isolation_forest:
+      enabled: true
+      n_estimators: 150
+      contamination: 0.03
+      max_samples: 0.2
+
+    hdbscan:
+      enabled: true
+      min_cluster_size: 50
+      min_samples: 10
+      metric: euclidean
+
+  community_detection:
+    louvain:
+      resolution: 1.0
+      random_state: 42
+
+validation:
+  conceptual_soundness: true
+  robustness:
+    perturbation_noise: 0.05
+  fairness:
+    sensitive_attributes:
+      - sender_type
+      - amount_category
+  explainability:
+    shap:
+      enabled: true
+      sample_size: 5000
+  uncertainty:
+    bootstrap_iterations: 30
+  reproducibility:
+    seed: 42
+
+logging:
+  level: INFO
+  file: logs/pipeline.log
+  structured: true
+
+# Renamed columns
+column_renaming:
+  nameOrig: sender_id
+  nameDest: recipient_id
+  oldbalanceOrg: old_balance_sender
+  newbalanceOrig: new_balance_sender
+  oldbalanceDest: old_balance_receiver
+  newbalanceDest: new_balance_receiver
+
+# Groups for preprocessing src/data/preprocessor.py
+preprocessing_logic:
+  feature_groups:
+    numerical:
+      - old_balance_sender
+      - new_balance_sender
+      - old_balance_receiver
+      - new_balance_receiver
+      - sender_freq
+      - recipient_freq
+      - sender_tenure
+      - recipient_tenure
+      - balance_ratio
+    log_transform:
+      - amount
+    sign_log_transform:
+      - sender_balance_diff
+      - receiver_balance_diff
+    categorical:
+      - type
+      - amount_category
+      - is_weekend
+    cyclical:
+      - hour
+      - day_of_month
+      - day_of_week
+    metadata_cols:
+      - sender_id
+      - recipient_id
+      - step
+      - isFraud
+      - isFlaggedFraud
+      - day_of_week
+      - week_of_month
+
+# Pandera (src/data/quality_checks.py)
+validation_schema:
+  categories:
+    type: ["CASH_IN", "CASH_OUT", "DEBIT", "PAYMENT", "TRANSFER"]
+    sender_type: ["C", "M", "U"]
+    recipient_type: ["C", "M", "U"]
+    amount_category: ["Small", "Medium", "Large", "Critical_Threshold"]
+    days_of_week: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+# ==========================================================================
+# MODEL TRAINING & VALIDATION SCOPE
+# ==========================================================================
+model_features:
+  - amount
+  - sender_balance_diff
+  - receiver_balance_diff
+  - balance_ratio
+  - sender_freq
+  - recipient_freq
+  - hour_sin
+  - hour_cos
+  - day_of_week_sin
+  - day_of_week_cos

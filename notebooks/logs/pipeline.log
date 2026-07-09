@@ -1,0 +1,60 @@
+{"timestamp": "2026-06-25 17:41:55", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "__init__", "message": "PaySimLoader initialized"}
+{"timestamp": "2026-06-25 17:41:55", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "__init__", "message": "Raw dataset path: data\\raw\\paysim.csv"}
+{"timestamp": "2026-06-25 17:41:55", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "load_sample", "message": "Generating intelligent sample of ~100000 rows"}
+{"timestamp": "2026-06-25 17:41:55", "level": "ERROR", "logger": "src.data.loader", "module": "loader", "function": "load_sample", "message": "Dataset not found at: data\\raw\\paysim.csv"}
+{"timestamp": "2026-06-25 17:50:10", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "__init__", "message": "PaySimLoader initialized"}
+{"timestamp": "2026-06-25 17:50:10", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "__init__", "message": "Raw dataset path: data\\raw\\paysim.csv"}
+{"timestamp": "2026-06-25 17:50:10", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "load_sample", "message": "Generating intelligent sample of ~100000 rows"}
+{"timestamp": "2026-06-25 17:50:10", "level": "ERROR", "logger": "src.data.loader", "module": "loader", "function": "load_sample", "message": "Dataset not found at: data\\raw\\paysim.csv"}
+{"timestamp": "2026-06-25 17:50:30", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "__init__", "message": "PaySimLoader initialized"}
+{"timestamp": "2026-06-25 17:50:30", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "__init__", "message": "Raw dataset path: data\\raw\\paysim.csv"}
+{"timestamp": "2026-06-25 17:50:30", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "load_sample", "message": "Generating intelligent sample of ~100000 rows"}
+{"timestamp": "2026-06-25 17:50:30", "level": "ERROR", "logger": "src.data.loader", "module": "loader", "function": "load_sample", "message": "Dataset not found at: data\\raw\\paysim.csv"}
+{"timestamp": "2026-06-25 17:52:50", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "__init__", "message": "PaySimLoader initialized"}
+{"timestamp": "2026-06-25 17:52:50", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "__init__", "message": "Raw dataset path: data\\raw\\paysim.csv"}
+{"timestamp": "2026-06-25 17:52:50", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "load_sample", "message": "Generating intelligent sample of ~100000 rows"}
+{"timestamp": "2026-06-25 17:52:50", "level": "ERROR", "logger": "src.data.loader", "module": "loader", "function": "load_sample", "message": "Dataset not found at: data\\raw\\paysim.csv"}
+{"timestamp": "2026-06-25 17:53:08", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "__init__", "message": "PaySimLoader initialized"}
+{"timestamp": "2026-06-25 17:53:08", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "__init__", "message": "Raw dataset path: data\\raw\\paysim.csv"}
+{"timestamp": "2026-06-25 17:53:08", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "load_sample", "message": "Generating intelligent sample of ~100000 rows"}
+{"timestamp": "2026-06-25 17:53:08", "level": "ERROR", "logger": "src.data.loader", "module": "loader", "function": "load_sample", "message": "Dataset not found at: data\\raw\\paysim.csv"}
+{"timestamp": "2026-06-25 17:57:55", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "__init__", "message": "PaySimLoader initialized"}
+{"timestamp": "2026-06-25 17:57:55", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "__init__", "message": "Raw dataset path: data\\raw\\paysim.csv"}
+{"timestamp": "2026-06-25 17:57:55", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "load_sample", "message": "Generating intelligent sample of ~100000 rows"}
+{"timestamp": "2026-06-25 17:57:55", "level": "ERROR", "logger": "src.data.loader", "module": "loader", "function": "load_sample", "message": "Dataset not found at: data\\raw\\paysim.csv"}
+{"timestamp": "2026-06-25 17:58:07", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "__init__", "message": "PaySimLoader initialized"}
+{"timestamp": "2026-06-25 17:58:07", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "__init__", "message": "Raw dataset path: data\\raw\\paysim.csv"}
+{"timestamp": "2026-06-25 17:58:07", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "load_sample", "message": "Generating intelligent sample of ~100000 rows"}
+{"timestamp": "2026-06-25 17:58:07", "level": "ERROR", "logger": "src.data.loader", "module": "loader", "function": "load_sample", "message": "Dataset not found at: data\\raw\\paysim.csv"}
+{"timestamp": "2026-06-25 17:58:43", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "load_sample", "message": "Generating intelligent sample of ~100000 rows"}
+{"timestamp": "2026-06-25 17:58:43", "level": "ERROR", "logger": "src.data.loader", "module": "loader", "function": "load_sample", "message": "Dataset not found at: data\\raw\\paysim.csv"}
+{"timestamp": "2026-06-25 17:58:55", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "load_sample", "message": "Generating intelligent sample of ~100000 rows"}
+{"timestamp": "2026-06-25 17:58:55", "level": "ERROR", "logger": "src.data.loader", "module": "loader", "function": "load_sample", "message": "Dataset not found at: data\\raw\\paysim.csv"}
+{"timestamp": "2026-06-25 18:13:53", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "__init__", "message": "PaySimLoader initialized successfully"}
+{"timestamp": "2026-06-25 18:13:53", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "__init__", "message": "Resolved raw dataset path: C:\\Users\\Yves-Ricky\\Desktop\\aml_network\\data\\raw\\paysim.csv"}
+{"timestamp": "2026-06-25 18:13:53", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "load_sample", "message": "Generating intelligent sample of ~100000 rows"}
+{"timestamp": "2026-06-25 18:14:06", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "load_sample", "message": "Final sample created: 100000 rows (Frauds: 8213, Normals: 91787)"}
+{"timestamp": "2026-06-25 18:15:24", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "__init__", "message": "PaySimLoader initialized successfully"}
+{"timestamp": "2026-06-25 18:15:24", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "__init__", "message": "Resolved raw dataset path: C:\\Users\\Yves-Ricky\\Desktop\\aml_network\\data\\raw\\paysim.csv"}
+{"timestamp": "2026-06-25 18:15:24", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "load_sample", "message": "Generating intelligent sample of ~100000 rows"}
+{"timestamp": "2026-06-25 18:15:37", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "load_sample", "message": "Final sample created: 100000 rows (Frauds: 8213, Normals: 91787)"}
+{"timestamp": "2026-06-26 00:44:28", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "__init__", "message": "PaySimLoader initialized successfully"}
+{"timestamp": "2026-06-26 00:44:28", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "__init__", "message": "Resolved raw dataset path: C:\\Users\\Yves-Ricky\\Desktop\\aml_network\\data\\raw\\paysim.csv"}
+{"timestamp": "2026-06-26 00:44:28", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "load_sample", "message": "Generating intelligent sample of ~100000 rows"}
+{"timestamp": "2026-06-26 00:44:42", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "load_sample", "message": "Final sample created: 100000 rows (Frauds: 8213, Normals: 91787)"}
+{"timestamp": "2026-06-26 16:09:15", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "__init__", "message": "PaySimLoader initialized successfully"}
+{"timestamp": "2026-06-26 16:09:15", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "__init__", "message": "Resolved raw dataset path: C:\\Users\\Yves-Ricky\\Desktop\\aml_network\\data\\raw\\paysim.csv"}
+{"timestamp": "2026-06-26 16:09:15", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "load_sample", "message": "Generating intelligent sample of ~100000 rows"}
+{"timestamp": "2026-06-26 16:09:36", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "load_sample", "message": "Final sample created: 100000 rows (Frauds: 8213, Normals: 91787)"}
+{"timestamp": "2026-06-26 16:44:01", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "__init__", "message": "PaySimLoader initialized successfully"}
+{"timestamp": "2026-06-26 16:44:01", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "__init__", "message": "Resolved raw dataset path: C:\\Users\\Yves-Ricky\\Desktop\\aml_network\\data\\raw\\paysim.csv"}
+{"timestamp": "2026-06-26 16:44:01", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "load_sample", "message": "Generating intelligent sample of ~100000 rows"}
+{"timestamp": "2026-06-26 16:44:14", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "load_sample", "message": "Final sample created: 100000 rows (Frauds: 8213, Normals: 91787)"}
+{"timestamp": "2026-06-26 16:48:09", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "__init__", "message": "PaySimLoader initialized successfully"}
+{"timestamp": "2026-06-26 16:48:09", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "__init__", "message": "Resolved raw dataset path: C:\\Users\\Yves-Ricky\\Desktop\\aml_network\\data\\raw\\paysim.csv"}
+{"timestamp": "2026-06-26 16:48:09", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "load_sample", "message": "Generating intelligent sample of ~100000 rows"}
+{"timestamp": "2026-06-26 16:48:21", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "load_sample", "message": "Final sample created: 100000 rows (Frauds: 8213, Normals: 91787)"}
+{"timestamp": "2026-06-26 16:56:22", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "__init__", "message": "PaySimLoader initialized successfully"}
+{"timestamp": "2026-06-26 16:56:22", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "__init__", "message": "Resolved raw dataset path: C:\\Users\\Yves-Ricky\\Desktop\\aml_network\\data\\raw\\paysim.csv"}
+{"timestamp": "2026-06-26 16:56:22", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "load_sample", "message": "Generating intelligent sample of ~100000 rows"}
+{"timestamp": "2026-06-26 16:56:34", "level": "INFO", "logger": "src.data.loader", "module": "loader", "function": "load_sample", "message": "Final sample created: 100000 rows (Frauds: 8213, Normals: 91787)"}
