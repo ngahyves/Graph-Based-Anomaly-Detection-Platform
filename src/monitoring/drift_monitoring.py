@@ -55,14 +55,14 @@ data_drift_result.save_html(str(report_dir / "data_drift_report.html"))
 
 print("Generating Data Drift Report (Features)...")
 # Prediction Drift: compares the distribution of the Isolation Forest anomaly scores
-# Rapport 1 : Analyse globale de dérive sur les features d'origine
+# Report 1: Overall Drift Analysis of the Original Features
 data_drift = Report(metrics=[DataDriftPreset()])
 data_drift_result = data_drift.run(reference_data=train[features], current_data=test[features])
 data_drift_result.save_html(str(report_dir / "data_drift_report.html"))
 
 print("Generating Prediction Drift Report (Anomaly Scores)...")
-# Rapport 2 : Ciblé spécifiquement sur le score d'anomalie
-# DataDriftPreset accepte un filtre "columns" pour isoler une variable précise !
+# Report 2: Focuses specifically on the anomaly score
+# DataDriftPreset accepts a “columns” filter to isolate a specific variable!
 pred_drift = Report(metrics=[DataDriftPreset(columns=["anomaly_score"])])
 pred_drift_result = pred_drift.run(reference_data=train, current_data=test)
 pred_drift_result.save_html(str(report_dir / "prediction_drift_report.html"))

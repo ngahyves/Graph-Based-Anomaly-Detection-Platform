@@ -3,7 +3,7 @@
 # 1. Quick Start & Executionbash
 ```
 # 1. Clone and navigate
-git clone <URL_REPO>
+git clone https://github.com/ngahyves/Graph-Based-Anomaly-Detection-Platform.git
 cd Graph-Based-Anomaly-Detection-Platform
 
 # 2. Setup and isolate runtime
